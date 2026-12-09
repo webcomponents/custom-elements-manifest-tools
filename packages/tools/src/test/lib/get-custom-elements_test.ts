@@ -4,13 +4,10 @@
  * SPDX-License-Identifier: BSD-3-Clause
  */
 
-/* eslint-disable @typescript-eslint/no-non-null-assertion */
-
 import {readFile} from 'fs/promises';
 import {fileURLToPath} from 'url';
 
 import {suite} from 'uvu';
-// eslint-disable-next-line import/extensions
 import * as assert from 'uvu/assert';
 
 import type {Package} from 'custom-elements-manifest/schema.js';
